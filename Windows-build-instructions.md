@@ -37,7 +37,7 @@ vcpkg install <package>
 - qt5-winextras:x86-windows-static
 - libtorrent:x86-windows-static
 - jsoncpp:x86-windows-static
-- lyra2`-file-encryptor:x86-windows-static
+- lyra2-file-encryptor:x86-windows-static
 
 # CMakeSettings on Visual Studio
 
