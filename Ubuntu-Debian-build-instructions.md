@@ -10,9 +10,15 @@
 
 Torrente and newer versions of qBittorrent uses Qt 5.14. The available version in default repositories are Qt 5.9. To add a repository reference with Qt 5.14, add this ppa to your repositories:
 
+Bionic (Ubuntu 18):
 https://launchpad.net/~beineri/+archive/ubuntu/opt-qt-5.14.0-bionic
 
 `sudo add-apt-repository ppa:beineri/opt-qt-5.14.0-bionic`
+
+Focal (Ubuntu 20):
+https://launchpad.net/~beineri/+archive/ubuntu/opt-qt-5.14.0-bionic
+
+`sudo add-apt-repository ppa:beineri/opt-qt-5.14.2-focal`
 
 `sudo apt-get update`
 
