@@ -46,7 +46,7 @@ We use vcpkg dependencies, so:
 ```
 git clone https://github.com/amazon-biobank/vcpkg.git
 cd ./vcpkg 
-./bootstrap-vcpkg.bat -disableMetrics
+./bootstrap-vcpkg.sh
 ./vcpkg integrate install
 
 ./vcpkg install lyra2-file-encryptor
