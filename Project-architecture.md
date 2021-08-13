@@ -14,7 +14,7 @@ When user executes Torrente, an instance of Payfluxo is also started. Once Payfl
 
 ## Hyperledger backend payment
 
-This project is built with an architecture that permits an easy change of payment backend. For now, the project uses a federated blockchain from [Amazon Biobank] (https://github.com/amazon-biobank/biobank) in order to register funds freezing, funds redeem and so on.
+This project is built with an architecture that permits an easy change of payment backend. For now, the project uses a federated blockchain from [Amazon Biobank](https://github.com/amazon-biobank/biobank) in order to register funds freezing, funds redeem and so on.
 
 ## Understanding further
 
