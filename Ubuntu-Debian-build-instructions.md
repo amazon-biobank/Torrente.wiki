@@ -50,6 +50,7 @@ cd ./vcpkg
 ./vcpkg integrate install
 
 ./vcpkg install lyra2-file-encryptor
+./vcpkg install jsoncpp
 ./vcpkg install libtorrent (if didn't build it yourself)
 ```
 
