@@ -26,6 +26,11 @@ and finally:
 
 `sudo apt install --no-install-recommends qt514base qt514tools qt514svg qt514websockets`
 
+Jammy (Ubuntu 22):
+
+`sudo apt install -y qtbase5-dev qttools5-dev libqt5svg5-dev libqt5websockets5-dev`
+
+
 ## Libtorrent dependency
 
 The libtorrent available in default repositories is 1.2.12, but we need 1.2.13. You can do it in two ways: add it in vcpkg dependencies instructions or build it yourself.
