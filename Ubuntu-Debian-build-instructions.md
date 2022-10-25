@@ -6,6 +6,8 @@
 
 `sudo apt install libboost-dev libboost-system-dev libboost-chrono-dev libboost-random-dev`
 
+`sudo apt-get install -y libx11-dev mesa-common-dev libxi-dev libxext-dev libgl1-mesa-dev libglu1-mesa-dev`
+
 ## Qt Dependencies
 
 Torrente and newer versions of qBittorrent uses Qt 5.14. The available version in default repositories are Qt 5.9. To add a repository reference with Qt 5.14, add this ppa to your repositories:
@@ -26,10 +28,7 @@ and finally:
 
 `sudo apt install --no-install-recommends qt514base qt514tools qt514svg qt514websockets`
 
-Jammy (Ubuntu 22):
-
-`sudo apt install -y qtbase5-dev qttools5-dev libqt5svg5-dev libqt5websockets5-dev`
-
+Jammy (Ubuntu 22): use vcpkg
 
 ## Libtorrent dependency
 
@@ -54,8 +53,11 @@ cd ./vcpkg
 ./bootstrap-vcpkg.sh
 ./vcpkg integrate install
 
-./vcpkg install lyra2-file-encryptor
-./vcpkg install jsoncpp
+./vcpkg install openssl
+./vcpkg install qt5-base
+./vcpkg install qt5-svg
+./vcpkg install qt5-tools
+./vcpkg install qt5-websockets
 ./vcpkg install libtorrent (if didn't build it yourself)
 ```
 
@@ -66,7 +68,7 @@ cd ./vcpkg
 ## Build Torrente
 
 ```
-./ubuntu-build.sh <path_to_your_vcpkg>/installed/x64-linux
+./ubuntu-build.sh <path_to_your_vcpkg>
 cmake --build build
 ```
 
