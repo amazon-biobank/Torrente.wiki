@@ -8,7 +8,7 @@
 
 `sudo apt-get install -y libx11-dev mesa-common-dev libxi-dev libxext-dev libgl1-mesa-dev libglu1-mesa-dev`
 
-`apt-get install -y bison flex autoconf-archive`
+`apt-get install -y bison flex autoconf-archive libxcb-xinerama0-dev`
 
 install these [deps](https://doc.qt.io/qt-5/linux-requirements.html)
 
