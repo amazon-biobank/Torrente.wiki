@@ -8,6 +8,8 @@
 
 `sudo apt-get install -y libx11-dev mesa-common-dev libxi-dev libxext-dev libgl1-mesa-dev libglu1-mesa-dev`
 
+`apt-get install -y bison flex`
+
 ## Qt Dependencies
 
 Torrente and newer versions of qBittorrent uses Qt 5.14. The available version in default repositories are Qt 5.9. To add a repository reference with Qt 5.14, add this ppa to your repositories:
