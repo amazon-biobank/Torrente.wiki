@@ -46,6 +46,6 @@ Toolchain Script:
 
 CMake build Arguments:
 
-`DVCPKG_TARGET_TRIPLET="x86-windows-static" -DMSVC_RUNTIME_DYNAMIC=OFF`
+`-DVCPKG_TARGET_TRIPLET="x86-windows-static" -DMSVC_RUNTIME_DYNAMIC=OFF`
 
 Finally, start the build of Torrente.exe
